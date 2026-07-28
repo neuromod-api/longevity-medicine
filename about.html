@@ -1,0 +1,144 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>About — [Your Brand]</title>
+<meta name="description" content="The philosophy behind [Your Brand]: root-cause coaching for men, built on assessment before intervention.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Source+Serif+4:ital,opsz,wght@0,8..60,400;0,8..60,500;0,8..60,600;1,8..60,400;1,8..60,500&family=IBM+Plex+Sans:wght@400;500;600;700&family=IBM+Plex+Mono:wght@400;500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+<header class="site-header">
+  <div class="wrap nav-row">
+    <a href="index.html" class="brand">
+      
+      [Your Brand]
+    </a>
+    <button class="nav-toggle" aria-label="Open menu" onclick="document.querySelector('nav.primary').classList.toggle('open')"></button>
+    <nav class="primary">
+      <a href="index.html">Home</a>
+      <a href="services.html">Services</a>
+      <a href="learn.html">Learn</a>
+      <a href="pricing.html">Pricing</a>
+      <a href="about.html" class="active">About</a>
+      <a href="contact.html">Contact</a>
+      <a href="contact.html" class="btn btn-primary">Book an intake call</a>
+    </nav>
+  </div>
+</header>
+
+<main>
+
+  <section class="hero" style="padding-bottom: 36px;">
+    <div class="wrap grid-2">
+      <div>
+        <span class="eyebrow">About</span>
+        <h1>Assessment before intervention. Always.</h1>
+        <p class="lede">[Your Brand] exists because most men are handed a protocol before anyone has actually measured what's wrong with them. We do it in the other order — go below the waterline first.</p>
+      </div>
+      <div class="quote-block reveal">
+        Every plan starts with a number, not a guess.
+        <div class="quote-attr">— Founding philosophy</div>
+      </div>
+    </div>
+  </section>
+
+  <div class="divider"></div>
+
+  <section>
+    <div class="wrap grid-2">
+      <div>
+        <span class="eyebrow">Why [Your Brand] exists</span>
+        <h2>Built for the men in between.</h2>
+        <p>Between "you're fine" and "you need a specialist" sits a large group of men — usually late 30s to mid-50s — who feel like they're aging faster than they should. Tired by 2pm. Foggy in meetings. Joints that didn't used to talk back. Their labs come back "normal," and the conversation ends there.</p>
+        <p>[Your Brand] was built for that gap: a structured, data-first program that treats fatigue, brain fog, and joint pain as signals worth investigating, not just symptoms to push through.</p>
+      </div>
+      <div>
+        <span class="eyebrow">How we work</span>
+        <h2>Coaching first, clinical when warranted.</h2>
+        <p>We're a coaching practice, not a clinic — and we're upfront about that. Every program is built around nutrition, sleep, and metabolic fine-tuning, delivered through structured assessment and weekly iteration rather than a static plan.</p>
+        <p>Where labs point to something that needs a licensed provider — hormonal therapy, medication, or a formal diagnosis — we say so plainly, and we're building toward in-house nurse practitioner and physician support so that path doesn't require starting over with a stranger.</p>
+      </div>
+    </div>
+  </section>
+
+  <div class="divider"></div>
+
+  <section>
+    <div class="wrap">
+      <span class="eyebrow">What we believe</span>
+      <div class="grid-3">
+        <div class="card reveal">
+          <h3>Measure first</h3>
+          <p style="font-size:0.92rem;">No protocol before an assessment. If we haven't measured it, we're not guessing at fixing it.</p>
+        </div>
+        <div class="card reveal">
+          <h3>Root cause, not symptom relief</h3>
+          <p style="font-size:0.92rem;">Coffee and ibuprofen manage symptoms. We look below the waterline, at what's actually producing them.</p>
+        </div>
+        <div class="card reveal">
+          <h3>Iterate on data</h3>
+          <p style="font-size:0.92rem;">Plans change as your numbers change — re-testing on a set cadence, not a one-and-done handoff.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <div class="divider"></div>
+
+  <section>
+    <div class="wrap">
+      <div class="cta-band">
+        <span class="eyebrow" style="color:#bcdad6;">Curious if this fits your case?</span>
+        <h2>Book a 30-minute intake call.</h2>
+        <a href="contact.html" class="btn btn-primary">Book an intake call</a>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer class="site-footer">
+  <div class="wrap">
+    <div class="footer-row">
+      <div>
+        <a href="index.html" class="brand">
+          
+          [Your Brand]
+        </a>
+        <p style="max-width:32ch; margin-top:12px;">Root-cause health optimization coaching for men, built around nutrition, sleep, and metabolic function.</p>
+      </div>
+      <div class="footer-cols">
+        <div class="footer-col">
+          <h4>Site</h4>
+          <a href="index.html">Home</a>
+          <a href="services.html">Services</a>
+          <a href="learn.html">Learn</a>
+          <a href="pricing.html">Pricing</a>
+          <a href="about.html">About</a>
+          <a href="contact.html">Contact</a>
+        </div>
+        <div class="footer-col">
+          <h4>Stay in touch</h4>
+          <a href="subscribe.html">Subscribe to [Brand] Point</a>
+          <a href="mailto:hello@yourdomain.com">hello@yourdomain.com</a>
+        </div>
+      </div>
+    </div>
+    <p class="disclaimer">[Your Brand] provides health coaching and education. It is not medical care, and does not diagnose, treat, or prescribe. Clinical services, where applicable, are delivered separately by licensed providers.</p>
+  </div>
+</footer>
+
+<script>
+  const revealEls = document.querySelectorAll('.reveal');
+  const io = new IntersectionObserver((entries) => {
+    entries.forEach(e => { if (e.isIntersecting) { e.target.classList.add('in'); io.unobserve(e.target); } });
+  }, { threshold: 0.15 });
+  revealEls.forEach(el => io.observe(el));
+</script>
+
+</body>
+</html>
